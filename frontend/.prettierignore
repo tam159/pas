@@ -1,0 +1,8 @@
+.next
+node_modules
+out
+public
+*.config.js
+*.config.mjs
+pnpm-lock.yaml
+package-lock.json
