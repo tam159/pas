@@ -2,6 +2,8 @@
 
 AI-powered candidate classification system using rule-based filtering and LLMs for intelligent talent screening.
 
+<img width="1628" height="657" alt="Screenshot 2025-11-04 at 22 43 34" src="https://github.com/user-attachments/assets/9e6927ce-9dff-46f4-9854-99480a873898" />
+
 ## Overview
 
 This system implements a hybrid two-stage candidate classification pipeline:
